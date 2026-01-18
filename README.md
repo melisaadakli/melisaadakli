@@ -1,4 +1,4 @@
-# Melisa Adaklı 👋
+# Melisa Adaklı Mertdoğan👋
 ## Software Engineer | Specialized in AI Systems & Intelligent Automation
 
 Computer Engineering graduate with a strong foundation in telecommunications and a primary focus on **AI Engineering**. I bridge the gap between robust system deployment and deep learning solutions to build high-performance, intelligent applications.

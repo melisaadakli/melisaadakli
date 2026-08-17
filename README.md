@@ -27,5 +27,5 @@ Computer Engineering graduate with a strong foundation in telecommunications and
 
 ### 📫 Connect with Me
 - **LinkedIn:** [linkedin.com/in/melisa-adakli](https://www.linkedin.com/in/melisa-adakli)
-- **Email:** melisaadakli98@gmail.com
+- **Email:** melisa.a.adakli@gmail.com
 - **Location:** Izmir, Türkiye
